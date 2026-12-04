@@ -15,7 +15,7 @@ public final class SpotlessInfo {
     public static final String VERSION = "26.1.45";
 
     /** The package version build datetime. */
-    public static final String VERSION_BUILD_DATE_TIME = "December 2 2026 01:24:21 MST";
+    public static final String VERSION_BUILD_DATE_TIME = "December 4 2026 12:32:40 MST";
 
     private SpotlessInfo() {}
 }
