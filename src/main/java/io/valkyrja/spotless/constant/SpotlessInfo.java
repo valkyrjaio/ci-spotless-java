@@ -12,10 +12,10 @@ package io.valkyrja.spotless.constant;
 public final class SpotlessInfo {
 
     /** The package version. */
-    public static final String VERSION = "26.1.47";
+    public static final String VERSION = "26.1.48";
 
     /** The package version build datetime. */
-    public static final String VERSION_BUILD_DATE_TIME = "December 12 2026 19:31:13 MST";
+    public static final String VERSION_BUILD_DATE_TIME = "December 15 2026 01:10:13 MST";
 
     private SpotlessInfo() {}
 }
