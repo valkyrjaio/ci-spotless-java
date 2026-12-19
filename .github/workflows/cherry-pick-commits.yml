@@ -25,7 +25,7 @@ jobs:
   cherry-pick:
     name: Cherry-pick
     if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
-    uses: valkyrjaio/.github/.github/workflows/_cherry-pick-commits.yml@770ed55286e18a92d555f3fabd1ce7cf11f116a6
+    uses: valkyrjaio/.github/.github/workflows/_cherry-pick-commits.yml@b8112f1e0c1d8c44132d88bc777a2aaade684c93
     permissions:
       contents: write
     with:
