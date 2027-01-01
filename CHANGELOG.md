@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/ci-spotless-java/commits/26.x/compare/v26.1.51...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-spotless-java/commits/26.x/compare/v26.1.52...26.x)
+
+## [v26.1.52](https://github.com/valkyrjaio/ci-spotless-java/commits/26.x/compare/v26.1.51...v26.1.52) - 2027-01-01
+
+* [Workflow] ci: Update .github workflow refs to v26.31.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-spotless-java/pull/91
+* [Workflow] ci: Update .github workflow refs to v26.32.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-spotless-java/pull/93
 
 ## [v26.1.51](https://github.com/valkyrjaio/ci-spotless-java/commits/26.x/compare/v26.1.50...v26.1.51) - 2026-12-19
 
